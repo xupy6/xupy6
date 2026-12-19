@@ -17,20 +17,8 @@ CS student · Agent / LLM / Full-stack
 
 ### Merged
 
-| Repository | PR | Merged |
-| --- | --- | --- |
-| flaviomartil/herdr-jev | [#100](https://github.com/flaviomartil/herdr-jev/pull/100) | 2026-12-18 |
-| xupy6/tripmory | [#2](https://github.com/xupy6/tripmory/pull/2), [#4](https://github.com/xupy6/tripmory/pull/4), [#6](https://github.com/xupy6/tripmory/pull/6), [#8](https://github.com/xupy6/tripmory/pull/8), [#11](https://github.com/xupy6/tripmory/pull/11), [#13](https://github.com/xupy6/tripmory/pull/13), [#15](https://github.com/xupy6/tripmory/pull/15), [#17](https://github.com/xupy6/tripmory/pull/17) | 2026-12-17 – 2026-12-18 |
+![Merged pull requests](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=xupy6&status=merged&limit=20&theme=light)
 
 ### Open
 
-| Repository | PR |
-| --- | --- |
-| langgenius/dify | [#48924](https://github.com/langgenius/dify/pull/48924), [#48931](https://github.com/langgenius/dify/pull/48931), [#48935](https://github.com/langgenius/dify/pull/48935) |
-| cline/cline | [#16167](https://github.com/cline/cline/pull/16167), [#16169](https://github.com/cline/cline/pull/16169) |
-| TandoorRecipes/recipes | [#5007](https://github.com/TandoorRecipes/recipes/pull/5007) |
-| tribune-project/tribune-port | [#181](https://github.com/tribune-project/tribune-port/pull/181) |
-| langchain-ai/langchain-google | [#2205](https://github.com/langchain-ai/langchain-google/pull/2205) |
-| Lightning-AI/torchmetrics | [#3766](https://github.com/Lightning-AI/torchmetrics/pull/3766) |
-| Juneo-Lab/decision-forge | [#109](https://github.com/Juneo-Lab/decision-forge/pull/109) |
-| volcengine/OpenViking | [#9423](https://github.com/volcengine/OpenViking/pull/9423) |
+![Open pull requests](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=xupy6&status=open&limit=20&theme=light)
