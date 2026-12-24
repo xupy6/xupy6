@@ -1,24 +1,31 @@
 <div align="center">
 
-# xupy6
+# Hi there 👋, I'm 0x787079
 
-CS student · Agent / LLM / Full-stack
+## A developer exploring code, tools, and automation.
 
-[Email](mailto:xupy666@gmail.com)
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=xupy6&show_icons=true&hide_border=true&theme=default&custom_title=0x787079%27s%20GitHub%20Stats" alt="GitHub Stats" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xupy6&layout=compact&langs_count=6&hide_border=true&theme=default" alt="Most Used Languages" />
 
 </div>
 
-## Pull Requests
+## 🧰 Tech Stack
 
-### Merged
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
-![Merged pull requests](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=xupy6&status=merged&limit=20&theme=light)
+---
 
-### Open
+<div align="center">
 
-![Open pull requests](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=xupy6&status=open&limit=20&theme=light)
+*“Keep it simple, keep building.”*
+
+</div>
+
+<!-- Cards: github-readme-stats (MIT) · Badges: shields.io (open source) -->
