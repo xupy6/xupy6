@@ -21,3 +21,14 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
 <!-- Cards: github-readme-stats (MIT) · Badges: shields.io (open source) -->
+
+<div align="center">
+
+## 📸 每日一图
+
+<!-- DAILY_IMAGE_START -->
+<img src="https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
+<sub>2026-12-25 · 节日快乐！ · 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)</sub>
+<!-- DAILY_IMAGE_END -->
+
+</div>
