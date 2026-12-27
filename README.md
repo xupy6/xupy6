@@ -27,8 +27,8 @@
 ## 📸 每日一图
 
 <!-- DAILY_IMAGE_START -->
-<img src="https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
-<sub>2026-12-26 · 去户外透透气 · 峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)</sub>
+<img src="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
+<sub>2026-12-27 · 冰山诞生的地方 · 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)</sub>
 <!-- DAILY_IMAGE_END -->
 
 </div>
