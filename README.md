@@ -6,9 +6,9 @@
 
 ---
 
-<img src="https://github-readme-stats.vercel.app/api?username=xupy6&show_icons=true&hide_border=true&theme=default&custom_title=0x787079%27s%20GitHub%20Stats" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xupy6&theme=default" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xupy6&layout=compact&langs_count=6&hide_border=true&theme=default" alt="Most Used Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xupy6&theme=default" alt="Most Used Languages" />
 
 </div>
 
@@ -20,7 +20,7 @@
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
-<!-- Cards: github-readme-stats (MIT) · Badges: shields.io (open source) -->
+<!-- Cards: github-profile-summary-cards (MIT) · Badges: shields.io (open source) -->
 
 <div align="center">
 
