@@ -12,6 +12,17 @@
 
 </div>
 
+## Pull Requests
+
+<!-- PR stats: github-pr-stats (MIT) -->
+### Merged
+
+![Merged pull requests](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=xupy6&status=merged&limit=20&theme=light)
+
+### Open
+
+![Open pull requests](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=xupy6&status=open&limit=20&theme=light)
+
 ## 🧰 Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
