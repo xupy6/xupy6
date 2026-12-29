@@ -38,8 +38,8 @@
 ## 📸 每日一图
 
 <!-- DAILY_IMAGE_START -->
-<img src="https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
-<sub>2026-12-28 · 砂岩上的雕刻 · 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)</sub>
+<img src="https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
+<sub>2026-12-29 · 初尝巧克力山 · 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)</sub>
 <!-- DAILY_IMAGE_END -->
 
 </div>
