@@ -38,8 +38,8 @@
 ## 📸 每日一图
 
 <!-- DAILY_IMAGE_START -->
-<img src="https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
-<sub>2026-12-29 · 初尝巧克力山 · 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)</sub>
+<img src="https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
+<sub>2026-12-30 · 云端堡垒 · 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)</sub>
 <!-- DAILY_IMAGE_END -->
 
 </div>
