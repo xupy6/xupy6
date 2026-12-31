@@ -38,8 +38,8 @@
 ## 📸 每日一图
 
 <!-- DAILY_IMAGE_START -->
-<img src="https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
-<sub>2026-12-30 · 云端堡垒 · 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)</sub>
+<img src="https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
+<sub>2026-12-31 · 再见，2026！ · 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)</sub>
 <!-- DAILY_IMAGE_END -->
 
 </div>
