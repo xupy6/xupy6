@@ -14,14 +14,7 @@
 
 ## Pull Requests
 
-<!-- PR stats: github-pr-stats (MIT) -->
-### Merged
-
-![Merged pull requests](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=xupy6&status=merged&limit=20&theme=light)
-
-### Open
-
-![Open pull requests](https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=xupy6&status=open&limit=20&theme=light)
+[![Merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Axupy6%2Bis%3Apr%2Bis%3Amerged&query=%24.total_count&label=Merged%20PRs&color=8250df&style=flat&logo=github&logoColor=white)](https://github.com/search?q=author%3Axupy6+is%3Apr+is%3Amerged&type=pullrequests) [![Open PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Axupy6%2Bis%3Apr%2Bis%3Aopen&query=%24.total_count&label=Open%20PRs&color=1f883d&style=flat&logo=github&logoColor=white)](https://github.com/search?q=author%3Axupy6+is%3Apr+is%3Aopen&type=pullrequests)
 
 ## 🧰 Tech Stack
 
