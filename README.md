@@ -14,7 +14,15 @@
 
 ## Pull Requests
 
-[![Merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Axupy6%2Bis%3Apr%2Bis%3Amerged&query=%24.total_count&label=Merged%20PRs&color=8250df&style=flat&logo=github&logoColor=white)](https://github.com/search?q=author%3Axupy6+is%3Apr+is%3Amerged&type=pullrequests) [![Open PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Axupy6%2Bis%3Apr%2Bis%3Aopen&query=%24.total_count&label=Open%20PRs&color=1f883d&style=flat&logo=github&logoColor=white)](https://github.com/search?q=author%3Axupy6+is%3Apr+is%3Aopen&type=pullrequests)
+<div align="center">
+  <a href="https://github.com/search?q=author%3Axupy6+is%3Apr&type=pullrequests">
+    <img src="https://github-stats-extended.vercel.app/api?username=xupy6&hide=stars,commits,issues,contribs&show=prs_merged,prs_merged_percentage&include_merged_pull_requests=true&show_icons=true&hide_rank=true&custom_title=Pull%20Requests&card_width=380&disable_animations=true" alt="Pull Requests: total, merged and merged percentage" />
+  </a>
+  <br />
+  <a href="https://github.com/search?q=author%3Axupy6+is%3Apr+is%3Aopen&type=pullrequests">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Axupy6%2Bis%3Apr%2Bis%3Aopen&query=%24.total_count&label=Open%20PRs&color=1f883d&style=flat&logo=github&logoColor=white" alt="Open PRs" />
+  </a>
+</div>
 
 ## 🧰 Tech Stack
 
