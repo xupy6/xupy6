@@ -38,8 +38,8 @@
 ## 📸 每日一图
 
 <!-- DAILY_IMAGE_START -->
-<img src="https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
-<sub>2026-12-31 · 再见，2026！ · 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)</sub>
+<img src="https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&amp;rf=LaDigue_1920x1080.jpg&amp;pid=hp" alt="Bing 每日一图" width="100%">
+<sub>2027-01-01 · 新年小憩 · 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)</sub>
 <!-- DAILY_IMAGE_END -->
 
 </div>
